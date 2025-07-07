@@ -205,3 +205,97 @@ bool DFRobot_BMV080::getIntegrationTime(float integration_time)
 * **返回值:** 
     * `1`:成功。
     * `0`:失败。
+
+## setDutyCyclingPeriod
+
+* **C++/Arduino原型:**
+
+```C++
+bool DFRobot_BMV080::setDutyCyclingPeriod(uint16_t duty_cycling_period)
+```
+
+* **说明:** 设置工作周期。
+* **参数:** 
+    * `integration_time`:设置工作周期时间
+
+* **返回值:** 
+    * `1`:成功。
+    * `0`:失败。
+
+## getDutyCyclingPeriod
+
+* **C++/Arduino原型:**
+
+```C++
+bool DFRobot_BMV080::getDutyCyclingPeriod(uint16_t *duty_cycling_period)
+```
+
+* **说明:** 设置工作周期。
+* **参数:** 
+    * `integration_time`:设置工作周期时间
+
+* **返回值:** 
+    * `1`:成功。
+    * `0`:失败。
+
+## setObstructionDetection
+
+* **C++/Arduino原型:**
+
+```C++
+bool DFRobot_BMV080::setObstructionDetection(bool obstructed)
+```
+
+* **说明:** 设置是否开启障碍物检测。
+* **参数:** 
+    * `obstructed`: 0：关闭， 1：开启
+
+* **返回值:** 
+    * `1`:成功。
+    * `0`:失败。
+
+## getObstructionDetection
+
+* **C++/Arduino原型:**
+
+```C++
+bool DFRobot_BMV080::getObstructionDetection(void)
+```
+
+* **说明:** 获取障碍物检测开启/关闭状态。
+* **参数:** 无
+
+* **返回值:** 
+    * `1`:开启。
+    * `0`:关闭。
+
+## setDoVibrationFiltering
+
+* **C++/Arduino原型:**
+
+```C++
+bool DFRobot_BMV080::setDoVibrationFiltering(bool do_vibration_filtering)
+```
+
+* **说明:** 是否启动震动过滤功能。
+* **参数:** 
+    * `do_vibration_filtering`: 0：关闭， 1：开启
+
+* **返回值:** 
+    * `1`:成功。
+    * `0`:失败。
+
+## getDoVibrationFiltering
+
+* **C++/Arduino原型:**
+
+```C++
+bool DFRobot_BMV080::getDoVibrationFiltering(void)
+```
+
+* **说明:** 获取震动过滤功能开启/关闭状态。
+* **参数:** 无
+
+* **返回值:** 
+    * `1`:开启。
+    * `0`:关闭。
