@@ -55,22 +55,6 @@ void loop() {
 }
 ````
 
-## drawRect	
-* **C++/Arduino原型:**
-
-```C++
-void DFRobot_GDL::drawRect(int16_t x, int16_t y, int16_t w, int16_t h, uint16_t color)
-```
-
-* **说明:** 在`(x, y)`位置（左上边缘）绘制一个空心矩形，`w`和`h`是矩形的长和宽。
-* **参数:**
-    * `x`:矩形的起始点的x坐标位置。
-    * `y`:矩形的起始点的y坐标位置。
-    * `w`:矩形的宽度。 
-    * `h`:矩形的高度。
-	* `color`:矩形的颜色，该颜色为RGB565格式。
-* **返回值:** 无
-
 ## begin
 
 * **C++/Arduino原型:**
@@ -153,6 +137,71 @@ bool DFRobot_BMV080::getBmv080ID(char *id)
 * **说明:** 获取传感器的ID。
 * **参数:** 
     * `id`:用于存储ID的数组。
+* **返回值:** 
+    * `1`:成功。
+    * `0`:失败。
+
+## getBmv080Data
+
+* **C++/Arduino原型:**
+
+```C++
+bool DFRobot_BMV080::getBmv080Data(float *PM1, float *PM2_5, float *PM10)
+```
+
+* **说明:** 获取传感器的输出数据。
+* **参数:** 
+    * `PM1`:用来存放PM1数据。
+    * `PM2_5`:用来存放PM2.5数据。
+    * `PM10`:用来存放PM10数据。
+* **返回值:** 
+    * `1`:成功。
+    * `0`:失败。
+
+## setBmv080Mode
+
+* **C++/Arduino原型:**
+
+```C++
+bool DFRobot_BMV080::setBmv080Mode(uint8_t mode)
+```
+
+* **说明:** 设置传感器的测量模式。
+* **参数:** 
+    * `mode`:0：持续测量 1：按照指定时间间隔测量
+
+* **返回值:** 
+    * `1`:成功。
+    * `0`:失败。
+
+## setIntegrationTime
+
+* **C++/Arduino原型:**
+
+```C++
+bool DFRobot_BMV080::setIntegrationTime(float integration_time)
+```
+
+* **说明:** 间隔测量模式下设置间隔测量时间。
+* **参数:** 
+    * `integration_time`:设置的间隔测量时间
+
+* **返回值:** 
+    * `1`:成功。
+    * `0`:失败。
+
+## getIntegrationTime
+
+* **C++/Arduino原型:**
+
+```C++
+bool DFRobot_BMV080::getIntegrationTime(float integration_time)
+```
+
+* **说明:** 间隔测量模式下获取间隔测量时间。
+* **参数:** 
+    * `integration_time`:获取的间隔测量时间
+
 * **返回值:** 
     * `1`:成功。
     * `0`:失败。
