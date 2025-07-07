@@ -54,3 +54,59 @@ void loop() {
   //Serial.println("读取失败");
 }
 ````
+
+## drawRect	
+* **C++/Arduino原型:**
+
+```C++
+void DFRobot_GDL::drawRect(int16_t x, int16_t y, int16_t w, int16_t h, uint16_t color)
+```
+
+* **说明:** 在`(x, y)`位置（左上边缘）绘制一个空心矩形，`w`和`h`是矩形的长和宽。
+* **参数:**
+    * `x`:矩形的起始点的x坐标位置。
+    * `y`:矩形的起始点的y坐标位置。
+    * `w`:矩形的宽度。 
+    * `h`:矩形的高度。
+	* `color`:矩形的颜色，该颜色为RGB565格式。
+* **返回值:** 无
+
+## begin
+
+* **C++/Arduino原型:**
+
+```C++
+int DFRobot_BMV080_I2C::begin(void)
+```
+
+* **说明:** 初始化通信总线。
+* **参数:** 无
+* **返回值:** 无
+
+## openBmv080
+
+* **C++/Arduino原型:**
+
+```C++
+uint8_t DFRobot_BMV080::openBmv080(void)
+```
+
+* **说明:** 将bmv080句柄、写回调、读回调、延时回调函数传给bmv080 SDK。
+* **参数:** 无
+* **返回值:** 
+    * `0`:成功。
+    * `其他值`:失败状态码。
+
+## closeBmv080
+
+* **C++/Arduino原型:**
+
+```C++
+bool DFRobot_BMV080::closeBmv080(void)
+```
+
+* **说明:** 关闭BMV080。
+* **参数:** 无
+* **返回值:** 
+    * `1`:成功。
+    * `0`:失败。
