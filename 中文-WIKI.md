@@ -1,5 +1,7 @@
 # C++/Arduino示例教程
-`#include "DFRobot_BMV080.h"
+
+```C++
+#include "DFRobot_BMV080.h"
 #include <string>
 
 SET_LOOP_TASK_STACK_SIZE(60 * 1024); // 60KB
@@ -51,4 +53,4 @@ void loop() {
   delay(1000);
   //Serial.println("读取失败");
 }
-`
+````
