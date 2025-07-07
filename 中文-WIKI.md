@@ -331,3 +331,17 @@ uint8_t DFRobot_BMV080::getMeasurementAlgorithm(void)
     * `1`:快速响应算法。
     * `2`:平衡算法。
     * `3`:高精度算法。
+
+## DFRobot_BMV080_I2C
+
+* **C++/Arduino原型:**
+
+```C++
+class DFRobot_BMV080_I2C:public DFRobot_BMV080
+```
+
+* **说明:** IIC通信模式下BMV080的构造函数。
+* **用法:** 
+```C++
+DFRobot_BMV080_I2C sensor(&Wire);
+```
