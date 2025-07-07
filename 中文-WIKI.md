@@ -299,3 +299,35 @@ bool DFRobot_BMV080::getDoVibrationFiltering(void)
 * **返回值:** 
     * `1`:开启。
     * `0`:关闭。
+
+## setMeasurementAlgorithm
+
+* **C++/Arduino原型:**
+
+```C++
+bool DFRobot_BMV080::setMeasurementAlgorithm(uint8_t measurement_algorithm)
+```
+
+* **说明:** 设置传感器测量算法。
+* **参数:** 
+    * `measurement_algorithm`:1：快速响应算法，2：平衡算法，3：高精度算法。
+
+* **返回值:** 
+    * `1`:成功。
+    * `0`:失败。
+
+## getMeasurementAlgorithm
+
+* **C++/Arduino原型:**
+
+```C++
+uint8_t DFRobot_BMV080::getMeasurementAlgorithm(void)
+```
+
+* **说明:** 获取当前算法模式。
+* **参数:** 无
+    
+* **返回值:** 
+    * `1`:快速响应算法。
+    * `2`:平衡算法。
+    * `3`:高精度算法。
