@@ -1,3 +1,28 @@
+# BMV080的API函数列表
+* [C++/Aduino示例教程](#C++/Aduino示例教程)
+* [参考](#参考)
+    * [begin](#begin)
+    * [openBmv080](#openBmv080)
+    * [closeBmv080](#closeBmv080)
+    * [resetBmv080](#resetBmv080)
+    * [stopBmv080](#stopBmv080)
+    * [getBmv080DV](#getBmv080DV)
+    * [getBmv080ID](#getBmv080ID)
+    * [getBmv080Data](#getBmv080Data)
+    * [setBmv080Mode](#setBmv080Mode)
+    * [setIntegrationTime](#setIntegrationTime)
+    * [getIntegrationTime](#getIntegrationTime)
+    * [setDutyCyclingPeriod](#setDutyCyclingPeriod)
+    * [getDutyCyclingPeriod](#getDutyCyclingPeriod)
+    * [setObstructionDetection](#setObstructionDetection)
+    * [getObstructionDetection](#getObstructionDetection)
+    * [setDoVibrationFiltering](#setDoVibrationFiltering)
+    * [getDoVibrationFiltering](#getDoVibrationFiltering)
+    * [setMeasurementAlgorithm](#setMeasurementAlgorithm)
+    * [getMeasurementAlgorithm](#getMeasurementAlgorithm)
+    * [DFRobot_BMV080_I2C](#DFRobot_BMV080_I2C)
+
+
 # C++/Arduino示例教程
 
 ```C++
@@ -54,6 +79,7 @@ void loop() {
   //Serial.println("读取失败");
 }
 ````
+# 参考
 
 ## begin
 
@@ -104,6 +130,20 @@ bool DFRobot_BMV080::resetBmv080(void)
 ```
 
 * **说明:** 重置传感器单元，包括先前的配置都将恢复默认值。
+* **参数:** 无
+* **返回值:** 
+    * `1`:成功。
+    * `0`:失败。
+
+## stopBmv080
+
+* **C++/Arduino原型:**
+
+```C++
+bool DFRobot_BMV080::stopBmv080(void)
+```
+
+* **说明:** 停止传感器测量。
 * **参数:** 无
 * **返回值:** 
     * `1`:成功。
@@ -333,12 +373,6 @@ uint8_t DFRobot_BMV080::getMeasurementAlgorithm(void)
     * `3`:高精度算法。
 
 ## DFRobot_BMV080_I2C
-
-* **C++/Arduino原型:**
-
-```C++
-class DFRobot_BMV080_I2C:public DFRobot_BMV080
-```
 
 * **说明:** IIC通信模式下BMV080的构造函数。
 * **用法:** 
