@@ -91,7 +91,7 @@ int DFRobot_BMV080_I2C::begin(void)
 uint8_t DFRobot_BMV080::openBmv080(void)
 ```
 
-* **说明:** 将bmv080句柄、写回调、读回调、延时回调函数传给bmv080 SDK。
+* **说明:** 将bmv080句柄、写回调、读回调、延时回调函数传给bmv080 SDK，需要优先调用此函数再进行后续操作。
 * **参数:** 无
 * **返回值:** 
     * `0`:成功。
@@ -107,6 +107,52 @@ bool DFRobot_BMV080::closeBmv080(void)
 
 * **说明:** 关闭BMV080。
 * **参数:** 无
+* **返回值:** 
+    * `1`:成功。
+    * `0`:失败。
+
+## resetBmv080
+
+* **C++/Arduino原型:**
+
+```C++
+bool DFRobot_BMV080::resetBmv080(void)
+```
+
+* **说明:** 重置传感器单元，包括先前的配置都将恢复默认值。
+* **参数:** 无
+* **返回值:** 
+    * `1`:成功。
+    * `0`:失败。
+
+## getBmv080DV
+
+* **C++/Arduino原型:**
+
+```C++
+bool DFRobot_BMV080::getBmv080DV(uint16_t &major, uint16_t &minor, uint16_t &patch)
+```
+
+* **说明:** 获得传感器的驱动版本。
+* **参数:** 
+    * `major`:主要版本号。
+    * `minor`:次要版本号。
+    * `patch`:补丁版本号。
+* **返回值:** 
+    * `1`:成功。
+    * `0`:失败。
+
+## getBmv080ID
+
+* **C++/Arduino原型:**
+
+```C++
+bool DFRobot_BMV080::getBmv080ID(char *id)
+```
+
+* **说明:** 获取传感器的ID。
+* **参数:** 
+    * `id`:用于存储ID的数组。
 * **返回值:** 
     * `1`:成功。
     * `0`:失败。
