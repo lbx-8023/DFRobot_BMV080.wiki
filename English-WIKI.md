@@ -156,7 +156,7 @@ bool DFRobot_BMV080::stopBmv080(void)
 bool DFRobot_BMV080::getBmv080DV(uint16_t &major, uint16_t &minor, uint16_t &patch)
 ```
 
-* **Description:**Obtain the driver version of the sensor.。
+* **Description:** Obtain the driver version of the sensor.。
 * **Parameter:** 
     * `major`:Main version number.
     * `minor`:Secondary version number.
@@ -279,101 +279,101 @@ bool DFRobot_BMV080::getDutyCyclingPeriod(uint16_t *duty_cycling_period)
 
 ## setObstructionDetection
 
-* **C++/Arduino原型:**
+* **C++/Arduino Example Tutorial:**
 
 ```C++
 bool DFRobot_BMV080::setObstructionDetection(bool obstructed)
 ```
 
-* **说明:** 设置是否开启障碍物检测。
-* **参数:** 
-    * `obstructed`: 0：关闭， 1：开启
+* **Description:** Set whether to enable obstacle detection.
+* **Parameter:** 
+    * `obstructed`: 0：close， 1：open
 
-* **返回值:** 
-    * `1`:成功。
-    * `0`:失败。
+* **Return Value:** 
+    * `1`:successful。
+    * `0`:error。
 
 ## getObstructionDetection
 
-* **C++/Arduino原型:**
+* **C++/Arduino Example Tutorial:**
 
 ```C++
 bool DFRobot_BMV080::getObstructionDetection(void)
 ```
 
-* **说明:** 获取障碍物检测开启/关闭状态。
-* **参数:** 无
+* **Description:** Obstacle detection on/off status is obtained.
+* **Parameter:** nono
 
-* **返回值:** 
-    * `1`:开启。
-    * `0`:关闭。
+* **Return Value:** 
+    * `1`:open。
+    * `0`:close。
 
 ## setDoVibrationFiltering
 
-* **C++/Arduino原型:**
+* **C++/Arduino Example Tutorial:**
 
 ```C++
 bool DFRobot_BMV080::setDoVibrationFiltering(bool do_vibration_filtering)
 ```
 
-* **说明:** 是否启动震动过滤功能。
-* **参数:** 
-    * `do_vibration_filtering`: 0：关闭， 1：开启
+* **Description:** Obstacle detection on/off status is obtained. Whether to activate the vibration filtering function.
+* **Parameter:** 
+    * `do_vibration_filtering`: 0：close， 1：open
 
-* **返回值:** 
-    * `1`:成功。
-    * `0`:失败。
+* **Return Value:** 
+    * `1`:successful。
+    * `0`:close。
 
 ## getDoVibrationFiltering
 
-* **C++/Arduino原型:**
+* **C++/Arduino Example Tutorial:**
 
 ```C++
 bool DFRobot_BMV080::getDoVibrationFiltering(void)
 ```
 
-* **说明:** 获取震动过滤功能开启/关闭状态。
-* **参数:** 无
+* **Description:** Obtain the status of the vibration filtering function (whether it is enabled or disabled).
+* **Parameter:** none
 
-* **返回值:** 
-    * `1`:开启。
-    * `0`:关闭。
+* **Return Value:** 
+    * `1`:open。
+    * `0`:close。
 
 ## setMeasurementAlgorithm
 
-* **C++/Arduino原型:**
+* **C++/Arduino Example Tutorial:**
 
 ```C++
 bool DFRobot_BMV080::setMeasurementAlgorithm(uint8_t measurement_algorithm)
 ```
 
-* **说明:** 设置传感器测量算法。
-* **参数:** 
-    * `measurement_algorithm`:1：快速响应算法，2：平衡算法，3：高精度算法。
+* **Description:** Set up the sensor measurement algorithm.
+* **Parameter:** 
+    * `measurement_algorithm`:1: Rapid Response Algorithm, 2: Balance Algorithm, 3: High Precision Algorithm.
 
-* **返回值:** 
-    * `1`:成功。
-    * `0`:失败。
+* **Return Value:** 
+    * `1`:successful.
+    * `0`:error.
 
 ## getMeasurementAlgorithm
 
-* **C++/Arduino原型:**
+* **C++/Arduino Example Tutorial:**
 
 ```C++
 uint8_t DFRobot_BMV080::getMeasurementAlgorithm(void)
 ```
 
-* **说明:** 获取当前算法模式。
-* **参数:** 无
+* **Description:** Obtain the current algorithm mode.
+* **Parameter:** none
     
-* **返回值:** 
-    * `1`:快速响应算法。
-    * `2`:平衡算法。
-    * `3`:高精度算法。
+* **Return Value:** 
+    * `1`:Fast response algorithm.
+    * `2`:Balance algorithm.
+    * `3`:High-precision algorithm.
 
 ## DFRobot_BMV080_I2C
 
-* **说明:** IIC通信模式下BMV080的构造函数。
+* **Description:** The constructor of BMV080 in the IIC communication mode.
 * **用法:** 
 ```C++
 DFRobot_BMV080_I2C sensor(&Wire);
